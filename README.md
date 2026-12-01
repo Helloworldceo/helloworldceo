@@ -36,33 +36,37 @@ Software / AI Engineer shipping full products end-to-end, across applied AI (RAG
 
 ## 🚀 Featured projects
 
-**🛡️ AI & network security**
-
 | Project | What it does | Stack |
 |---|---|---|
-| **[AI-Agent-Red-Team](https://github.com/Helloworldceo/AI-Agent-Red-Team)** · [live demo](https://helloworldceo.github.io/AI-Agent-Red-Team) | Red-teaming for tool-calling and RAG-backed AI agents: multi-turn attacks, injection via retrieved docs, and a daily findings log | Python · FastAPI · LangGraph · React |
-| **[ai-security-daily](https://github.com/Helloworldceo/ai-security-daily)** | Automated daily digest of new arXiv research on AI/LLM security: prompt injection, jailbreaks, agent and RAG security | Python |
-| **[network-traffic-analyzer](https://github.com/Helloworldceo/network-traffic-analyzer)** | TCP sniffer that flags port scans and cleartext credentials in live traffic | Python · Scapy |
-
-**🤖 Applied AI**
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[rag-assistant](https://github.com/Helloworldceo/rag-assistant)** | Talk to your documents: upload PDFs or text, ask questions, get grounded answers with inline citations and conversation memory | Python · LangChain · Streamlit |
-| **[sql-data-analyst-assistant](https://github.com/Helloworldceo/sql-data-analyst-assistant)** | Natural language → SQL, with auto-generated charts and AI summaries of the results | Python · LangChain · Streamlit · SQLite / PostgreSQL |
-
-**⚙️ Backend & systems**
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[vpn-fleet-manager](https://github.com/Helloworldceo/vpn-fleet-manager)** | Spring Boot back office for a VPN fleet: node management and client config issuance | Java 17 · Spring Boot · MyBatis · PostgreSQL · Redis · Docker |
-| **[systems-from-scratch](https://github.com/Helloworldceo/systems-from-scratch)** | Core building blocks of real software (caches, rate limiters, queues, storage engines, distributed protocols) built from scratch, with tests and design notes | Python |
+| 🛡️ **[AI-Agent-Red-Team](https://github.com/Helloworldceo/AI-Agent-Red-Team)** · [live demo](https://helloworldceo.github.io/AI-Agent-Red-Team) | Red-teaming for tool-calling and RAG-backed AI agents: multi-turn attacks, injection via retrieved docs, and a daily findings log | Python · FastAPI · LangGraph · React |
+| 🌐 **[vpn-fleet-manager](https://github.com/Helloworldceo/vpn-fleet-manager)** | Spring Boot back office for a VPN fleet: node management and client config issuance | Java 17 · Spring Boot · MyBatis · PostgreSQL · Redis · Docker |
+| 📚 **[rag-assistant](https://github.com/Helloworldceo/rag-assistant)** | Talk to your documents: upload PDFs or text, ask questions, get grounded answers with inline citations and conversation memory | Python · LangChain · Streamlit |
+| 🗃️ **[sql-data-analyst-assistant](https://github.com/Helloworldceo/sql-data-analyst-assistant)** | Natural language → SQL, with auto-generated charts and AI summaries of the results | Python · LangChain · Streamlit · SQLite / PostgreSQL |
+| 🔍 **[network-traffic-analyzer](https://github.com/Helloworldceo/network-traffic-analyzer)** | TCP sniffer that flags port scans and cleartext credentials in live traffic | Python · Scapy |
+| ✉️ **[todo-email-automation-agent](https://github.com/Helloworldceo/todo-email-automation-agent)** | AI agent that turns plain-English task reminders into professional emails and sends them on schedule | Python · DeepSeek · Streamlit · Gmail |
 
 <img src="./assets/divider.svg" width="100%"/>
 
-## 📊 GitHub streak
+## 🐍 Contribution snake
 
 <div align="center">
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Helloworldceo/Helloworldceo/output/github-contribution-grid-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Helloworldceo/Helloworldceo/output/github-contribution-grid-snake.svg" />
+<img alt="a snake eating through my GitHub contribution graph" src="https://raw.githubusercontent.com/Helloworldceo/Helloworldceo/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%"/>
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api/?username=Helloworldceo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Helloworldceo&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Helloworldceo&theme=tokyonight&hide_border=true" />
 
@@ -74,9 +78,15 @@ Software / AI Engineer shipping full products end-to-end, across applied AI (RAG
 
 <div align="center">
 
+![PUBG](https://img.shields.io/badge/🎯_PUBG-F2A900?style=for-the-badge&logoColor=white)
+![Call of Duty](https://img.shields.io/badge/🪖_Call_of_Duty-2B2B2B?style=for-the-badge&logoColor=white)
+![Genshin Impact](https://img.shields.io/badge/⚔️_Genshin_Impact-1B263B?style=for-the-badge&logoColor=white)
+![8 Ball Pool](https://img.shields.io/badge/🎱_8_Ball_Pool-1B5E3A?style=for-the-badge&logoColor=white)
 ![Chess](https://img.shields.io/badge/♟️_Chess-312E2B?style=for-the-badge&logoColor=white)
-![Football](https://img.shields.io/badge/⚽_Football-2E7D32?style=for-the-badge&logoColor=white)
 ![FIFA](https://img.shields.io/badge/🎮_FIFA-326295?style=for-the-badge&logoColor=white)
+![UNO](https://img.shields.io/badge/🃏_UNO-D32F2F?style=for-the-badge&logoColor=white)
+![Among Us](https://img.shields.io/badge/🚀_Among_Us-C51111?style=for-the-badge&logoColor=white)
+![Football](https://img.shields.io/badge/⚽_Football-2E7D32?style=for-the-badge&logoColor=white)
 
 </div>
 
