@@ -5,7 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7FA8D1&center=true&vCenter=true&width=600&lines=Agentic+AI+%E2%80%A2+LangChain+%2F+LangGraph;LLM+%26+Network+Security+Red-Teaming;Full-Stack%3A+React+%2F+Node+%2F+Python+%2F+Java;CSC+Scholar+%E2%80%A2+USTC+%E2%80%A2+Suzhou%2C+China)](https://git.io/typing-svg)
 
 [![Website](https://img.shields.io/badge/ethioweb.net-1b3a5c?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.ethioweb.net)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dawit-abdisa-44915518a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/helloworldceo)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davidabdisa40@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=Helloworldceo&color=7FA8D1&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/Helloworldceo)
 
